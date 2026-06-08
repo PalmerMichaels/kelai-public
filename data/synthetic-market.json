@@ -1,0 +1,83 @@
+{
+  "seed": "clean-room-quant-seed-2026-06-08",
+  "generatedAt": "2026-06-08T00:00:00.000Z",
+  "assets": [
+    {
+      "symbol": "FCT-A",
+      "name": "Fictional Automation Basket",
+      "theme": "automation",
+      "description": "Synthetic basket representing an invented automation research theme."
+    },
+    {
+      "symbol": "FCT-B",
+      "name": "Fictional Balance Basket",
+      "theme": "defensive balance",
+      "description": "Synthetic basket representing an invented low-drift defensive research theme."
+    },
+    {
+      "symbol": "FCT-C",
+      "name": "Fictional Compute Basket",
+      "theme": "compute infrastructure",
+      "description": "Synthetic basket representing an invented recovery and infrastructure research theme."
+    },
+    {
+      "symbol": "FCT-D",
+      "name": "Fictional Discovery Basket",
+      "theme": "early discovery",
+      "description": "Synthetic basket representing an invented high-volatility research theme."
+    }
+  ],
+  "prices": [
+    { "date": "2026-01-02", "symbol": "FCT-A", "close": 100.0, "volume": 120000 },
+    { "date": "2026-01-05", "symbol": "FCT-A", "close": 101.2, "volume": 123500 },
+    { "date": "2026-01-06", "symbol": "FCT-A", "close": 101.8, "volume": 119800 },
+    { "date": "2026-01-07", "symbol": "FCT-A", "close": 102.4, "volume": 124400 },
+    { "date": "2026-01-08", "symbol": "FCT-A", "close": 103.7, "volume": 128000 },
+    { "date": "2026-01-09", "symbol": "FCT-A", "close": 102.9, "volume": 131200 },
+    { "date": "2026-01-12", "symbol": "FCT-A", "close": 104.1, "volume": 130900 },
+    { "date": "2026-01-13", "symbol": "FCT-A", "close": 105.0, "volume": 132500 },
+    { "date": "2026-01-14", "symbol": "FCT-A", "close": 105.7, "volume": 134200 },
+    { "date": "2026-01-15", "symbol": "FCT-A", "close": 106.5, "volume": 133600 },
+    { "date": "2026-01-16", "symbol": "FCT-A", "close": 107.1, "volume": 136400 },
+    { "date": "2026-01-19", "symbol": "FCT-A", "close": 108.0, "volume": 138100 },
+
+    { "date": "2026-01-02", "symbol": "FCT-B", "close": 80.0, "volume": 95000 },
+    { "date": "2026-01-05", "symbol": "FCT-B", "close": 79.5, "volume": 94200 },
+    { "date": "2026-01-06", "symbol": "FCT-B", "close": 80.3, "volume": 96100 },
+    { "date": "2026-01-07", "symbol": "FCT-B", "close": 79.8, "volume": 94800 },
+    { "date": "2026-01-08", "symbol": "FCT-B", "close": 80.6, "volume": 97400 },
+    { "date": "2026-01-09", "symbol": "FCT-B", "close": 80.2, "volume": 96900 },
+    { "date": "2026-01-12", "symbol": "FCT-B", "close": 81.0, "volume": 98200 },
+    { "date": "2026-01-13", "symbol": "FCT-B", "close": 80.4, "volume": 97100 },
+    { "date": "2026-01-14", "symbol": "FCT-B", "close": 81.2, "volume": 98900 },
+    { "date": "2026-01-15", "symbol": "FCT-B", "close": 80.9, "volume": 98400 },
+    { "date": "2026-01-16", "symbol": "FCT-B", "close": 81.5, "volume": 99500 },
+    { "date": "2026-01-19", "symbol": "FCT-B", "close": 82.0, "volume": 100200 },
+
+    { "date": "2026-01-02", "symbol": "FCT-C", "close": 120.0, "volume": 142000 },
+    { "date": "2026-01-05", "symbol": "FCT-C", "close": 118.8, "volume": 145100 },
+    { "date": "2026-01-06", "symbol": "FCT-C", "close": 117.5, "volume": 147600 },
+    { "date": "2026-01-07", "symbol": "FCT-C", "close": 116.9, "volume": 149900 },
+    { "date": "2026-01-08", "symbol": "FCT-C", "close": 118.2, "volume": 151300 },
+    { "date": "2026-01-09", "symbol": "FCT-C", "close": 119.0, "volume": 150600 },
+    { "date": "2026-01-12", "symbol": "FCT-C", "close": 118.5, "volume": 152200 },
+    { "date": "2026-01-13", "symbol": "FCT-C", "close": 120.1, "volume": 154000 },
+    { "date": "2026-01-14", "symbol": "FCT-C", "close": 121.3, "volume": 156200 },
+    { "date": "2026-01-15", "symbol": "FCT-C", "close": 122.8, "volume": 158100 },
+    { "date": "2026-01-16", "symbol": "FCT-C", "close": 123.5, "volume": 157700 },
+    { "date": "2026-01-19", "symbol": "FCT-C", "close": 124.2, "volume": 159400 },
+
+    { "date": "2026-01-02", "symbol": "FCT-D", "close": 60.0, "volume": 72000 },
+    { "date": "2026-01-05", "symbol": "FCT-D", "close": 61.8, "volume": 76100 },
+    { "date": "2026-01-06", "symbol": "FCT-D", "close": 59.7, "volume": 78200 },
+    { "date": "2026-01-07", "symbol": "FCT-D", "close": 62.4, "volume": 80400 },
+    { "date": "2026-01-08", "symbol": "FCT-D", "close": 58.9, "volume": 83100 },
+    { "date": "2026-01-09", "symbol": "FCT-D", "close": 61.5, "volume": 84700 },
+    { "date": "2026-01-12", "symbol": "FCT-D", "close": 63.2, "volume": 87200 },
+    { "date": "2026-01-13", "symbol": "FCT-D", "close": 62.0, "volume": 86600 },
+    { "date": "2026-01-14", "symbol": "FCT-D", "close": 64.5, "volume": 88400 },
+    { "date": "2026-01-15", "symbol": "FCT-D", "close": 63.1, "volume": 87900 },
+    { "date": "2026-01-16", "symbol": "FCT-D", "close": 65.2, "volume": 90100 },
+    { "date": "2026-01-19", "symbol": "FCT-D", "close": 66.4, "volume": 91800 }
+  ]
+}
